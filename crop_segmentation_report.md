@@ -36,7 +36,7 @@ hsv_mask = cv2.bitwise_or(mask1, mask2)
 
 편향 (Bias): 기준 면적($A_{base}$) 대비 실험 면적($A_{test}$)의 오차율
 
-$$\text{Bias} (\%) = \frac{A_{test} - A_{base}}{A_{base}} \times 100$$
+$$\text{Bias} (\\%) = \frac{A_{test} - A_{base}}{A_{base}} \times 100$$
 
 Positive (+): 배경 노이즈 등으로 인한 과다 산출 (Over-segmentation)
 
@@ -44,7 +44,7 @@ Negative (-): 그림자나 결손으로 인한 과소 산출 (Under-segmentation
 
 정확도 (Accuracy): 기준 면적과의 일치율
 
-$$\text{Accuracy} (\%) = \left( 1 - \left| \frac{A_{test} - A_{base}}{A_{base}} \right| \right) \times 100$$
+$$\text{Accuracy} (\\%) = \left( 1 - \left| \frac{A_{test} - A_{base}}{A_{base}} \right| \right) \times 100$$
 
 3.3. 사례별 심층 분석사례<br>
 
