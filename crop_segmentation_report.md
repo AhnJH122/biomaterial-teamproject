@@ -48,16 +48,20 @@ $$\text{Accuracy} (\%) = \left( 1 - \left| \frac{A_{test} - A_{base}}{A_{base}} 
 
 3.3. 사례별 심층 분석사례<br>
 
-![](/image/apple_analysis_result.png)
 3.3.1. 사과 (Apple)<br>
+
+![](/image/apple_analysis_result.png)
 고채도 작물사과는 배경과의 색상 대비가 뚜렷하여 HSV 색 공간에서 분리가 용이한 고대비(High Contrast) 특성을 가진다.
 
 HSV (Acc: 95.9%): 조명 변화를 효과적으로 극복하여 높은 신뢰도를 유지했다. 다만, 사과 표면의 정반사(Specular Reflection) 현상으로 인해 마스크 내부에 국소적인 결손이 발생하였다.
 
 Adaptive (Acc: 90.3%): 그림자 영역에서 임계값 변화로 인해 하단 실루엣이 소실되는 음수 편향(-9.7%)이 관찰되었다.
 
-![](/image/avocado_analysis_result.png)
+
 3.3.2. 아보카도 (Avocado)<br>
+
+![](/image/avocado_analysis_result.png)
+
 저채도 작물아보카도는 어두운 톤의 나뭇결 배경과 명도/채도 값이 유사한 저대비(Low Contrast) 특성을 가진다.
 
 HSV (Acc: 90.9%): 배경 노이즈 제거 능력은 우수하나, 아보카도 고유의 어두운 색상이 임계 범위 경계에 위치하여 사과 대비 내부 결손율이 높게 나타났다.
